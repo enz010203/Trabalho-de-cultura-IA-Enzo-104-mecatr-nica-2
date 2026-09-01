@@ -1,13 +1,15 @@
+Trabalho de Cultura IA, Sobre Mecatrônica 
+Integrante: Enzo Di Siqueira 
+Turma: 104
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mecatrônica – onde máquinas ganham inteligência</title>
-    <!-- Font Awesome (ícones) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mecatrônica - A Engenharia do Futuro</title>
     <style>
-        /* Reset e base */
+        /* Reset básico */
         * {
             margin: 0;
             padding: 0;
@@ -15,458 +17,210 @@
         }
 
         body {
-            font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
-            background: #f4f7fc;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(145deg, #f5f7fa 0%, #e9edf5 100%);
             color: #1e2a3a;
-            line-height: 1.6;
-            scroll-behavior: smooth;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+            min-height: 100vh;
         }
 
         .container {
-            max-width: 1200px;
+            max-width: 1000px;
             margin: 0 auto;
-            padding: 0 24px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(2px);
+            padding: 2.5rem 3rem;
+            border-radius: 40px 40px 40px 40px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(255, 255, 255, 0.3);
         }
 
-        /* Cabeçalho / Navegação */
-        header {
-            background: linear-gradient(135deg, #0b1a2e, #1c3a5c);
-            color: #fff;
-            padding: 16px 0;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-        }
-
-        header .container {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-        }
-
-        .logo {
-            font-size: 1.6rem;
-            font-weight: 700;
-            letter-spacing: -0.5px;
-        }
-
-        .logo i {
-            color: #6fc2f0;
-            margin-right: 8px;
-        }
-
-        nav {
-            display: flex;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
-
-        nav a {
-            color: #e0edf9;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: color 0.2s;
-            border-bottom: 2px solid transparent;
-            padding-bottom: 4px;
-        }
-
-        nav a:hover {
-            color: #ffffff;
-            border-bottom-color: #6fc2f0;
-        }
-
-        /* Hero */
-        .hero {
-            background: linear-gradient(145deg, #102a40, #1f4b6e);
-            color: #fff;
-            padding: 80px 0 60px;
-            text-align: center;
-            border-bottom: 6px solid #6fc2f0;
-        }
-
-        .hero h1 {
-            font-size: 3rem;
+        /* CABEÇALHO PRINCIPAL (h1) */
+        h1 {
+            font-size: 3.2rem;
             font-weight: 800;
-            letter-spacing: -1px;
-            margin-bottom: 16px;
-        }
-
-        .hero h1 i {
-            color: #6fc2f0;
-            margin-right: 12px;
-        }
-
-        .hero p {
-            font-size: 1.3rem;
-            max-width: 800px;
-            margin: 0 auto 20px;
-            opacity: 0.9;
-        }
-
-        .hero .tagline {
-            font-size: 1.1rem;
-            background: rgba(255, 255, 255, 0.1);
+            background: linear-gradient(135deg, #0b2a4a, #1b6b8f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.25rem;
+            letter-spacing: -0.5px;
+            border-bottom: 4px solid #1b6b8f;
+            padding-bottom: 0.5rem;
             display: inline-block;
-            padding: 6px 24px;
-            border-radius: 40px;
-            backdrop-filter: blur(4px);
-            border: 1px solid rgba(255, 255, 255, 0.15);
         }
 
-        /* Seções */
-        section {
-            padding: 60px 0;
-            border-bottom: 1px solid #e2e8f0;
-        }
-
-        section:last-of-type {
-            border-bottom: none;
-        }
-
-        .section-title {
-            font-size: 2.2rem;
-            font-weight: 700;
-            margin-bottom: 12px;
-            color: #0b1a2e;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .section-title i {
-            color: #1c5a8b;
-            font-size: 2rem;
-        }
-
-        .section-sub {
-            font-size: 1.1rem;
+        .subhead {
+            font-size: 1.2rem;
             color: #2c3e50;
-            margin-bottom: 32px;
+            font-weight: 300;
+            margin-bottom: 2rem;
+            border-left: 6px solid #1b6b8f;
+            padding-left: 1rem;
+            background: rgba(27, 107, 143, 0.05);
+            border-radius: 0 12px 12px 0;
         }
 
-        /* Cards para os pilares */
-        .cards-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 24px;
-            margin-top: 16px;
-        }
-
-        .card {
-            background: #fff;
-            border-radius: 20px;
-            padding: 24px 20px;
-            box-shadow: 0 8px 24px rgba(0, 20, 40, 0.08);
-            transition: transform 0.2s, box-shadow 0.2s;
-            border: 1px solid rgba(0,0,0,0.03);
-        }
-
-        .card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 16px 40px rgba(0, 40, 80, 0.12);
-        }
-
-        .card i {
-            font-size: 2.4rem;
-            color: #1c5a8b;
-            margin-bottom: 12px;
-            display: inline-block;
-        }
-
-        .card h3 {
-            font-size: 1.3rem;
-            margin-bottom: 8px;
-            color: #0b1a2e;
-        }
-
-        .card p {
-            color: #2d3f52;
-            font-size: 0.95rem;
-        }
-
-        .card .meta {
-            font-weight: 600;
-            color: #1c5a8b;
-            font-size: 0.85rem;
-            margin-top: 10px;
-            display: block;
-            letter-spacing: 0.3px;
-        }
-
-        /* Lista de presença */
-        .presence-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-            gap: 16px;
-            margin: 20px 0 8px;
-        }
-
-        .presence-item {
-            background: #fff;
-            border-radius: 16px;
-            padding: 20px 16px;
-            text-align: center;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
-            border: 1px solid #edf2f7;
-            transition: background 0.2s;
-        }
-
-        .presence-item i {
+        /* CABEÇALHOS DE SEÇÃO (h2) */
+        h2 {
             font-size: 2rem;
-            color: #1c5a8b;
-            margin-bottom: 6px;
+            font-weight: 700;
+            color: #0b2a4a;
+            margin-top: 2.8rem;
+            margin-bottom: 1rem;
+            padding-left: 0.75rem;
+            border-left: 8px solid #1b6b8f;
+            padding-top: 0.2rem;
+            padding-bottom: 0.2rem;
+            background: linear-gradient(to right, rgba(27, 107, 143, 0.08), transparent);
+            border-radius: 0 8px 8px 0;
         }
 
-        .presence-item span {
-            display: block;
+        h2:first-of-type {
+            margin-top: 0.5rem;
+        }
+
+        p {
+            margin-bottom: 1.25rem;
+            font-size: 1.1rem;
+            color: #1e2a3a;
+        }
+
+        /* Lista de aplicações */
+        ul {
+            list-style: none;
+            margin: 1.5rem 0 1.5rem 1rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.8rem 1.5rem;
+        }
+
+        ul li {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="%231b6b8f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>') left center no-repeat;
+            background-size: 1.2rem;
+            padding-left: 2rem;
             font-weight: 500;
-            font-size: 0.95rem;
-        }
-
-        .presence-item:hover {
-            background: #e9f0fa;
-        }
-
-        /* Destaque texto */
-        .highlight-box {
-            background: #e6eff9;
-            border-left: 6px solid #1c5a8b;
-            padding: 24px 28px;
-            border-radius: 16px;
-            margin: 20px 0 10px;
-        }
-
-        .highlight-box p {
+            color: #0b2a4a;
             font-size: 1.05rem;
         }
 
-        .highlight-box strong {
-            color: #0b2a44;
+        /* Destaque para a introdução */
+        .intro {
+            font-size: 1.2rem;
+            background: rgba(27, 107, 143, 0.06);
+            padding: 1.2rem 1.8rem;
+            border-radius: 24px;
+            border: 1px solid rgba(27, 107, 143, 0.15);
+            margin-bottom: 1.8rem;
         }
 
-        /* Rodapé */
-        footer {
-            background: #0b1a2e;
-            color: #b6cddf;
-            padding: 30px 0;
+        /* Rodapé / Chamada final */
+        .future-box {
+            margin-top: 3rem;
+            padding: 1.8rem 2rem;
+            background: linear-gradient(135deg, #0b2a4a, #1b6b8f);
+            color: white;
+            border-radius: 32px;
             text-align: center;
-            border-top: 4px solid #1c5a8b;
+            box-shadow: 0 8px 20px rgba(27, 107, 143, 0.3);
         }
 
-        footer .container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 8px;
+        .future-box h2 {
+            color: white;
+            border-left-color: #ffd966;
+            background: transparent;
+            margin-top: 0;
+            padding-left: 0.75rem;
+            border-left: 8px solid #ffd966;
         }
 
-        footer i {
-            color: #6fc2f0;
-            margin: 0 4px;
+        .future-box p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.15rem;
         }
 
-        footer a {
-            color: #8fc9f0;
-            text-decoration: none;
-        }
-
-        footer a:hover {
-            text-decoration: underline;
-        }
-
-        /* responsivo */
+        /* Responsivo */
         @media (max-width: 700px) {
-            .hero h1 {
-                font-size: 2.2rem;
+            .container {
+                padding: 1.8rem 1.2rem;
+                border-radius: 28px;
             }
-            .hero p {
-                font-size: 1.1rem;
+
+            h1 {
+                font-size: 2.4rem;
             }
-            .section-title {
-                font-size: 1.8rem;
+
+            h2 {
+                font-size: 1.6rem;
             }
-            header .container {
-                flex-direction: column;
-                gap: 12px;
+
+            ul {
+                grid-template-columns: 1fr;
+                gap: 0.5rem;
             }
-            nav {
-                justify-content: center;
-                gap: 14px;
+
+            .future-box {
+                padding: 1.2rem;
+            }
+
+            .intro {
+                padding: 1rem;
             }
         }
 
         @media (max-width: 480px) {
-            .cards-grid {
-                grid-template-columns: 1fr 1fr;
+            h1 {
+                font-size: 1.9rem;
             }
-            .presence-grid {
-                grid-template-columns: 1fr 1fr;
+            .container {
+                padding: 1.2rem 0.8rem;
             }
         }
     </style>
 </head>
 <body>
-
-    <!-- Cabeçalho fixo -->
-    <header>
-        <div class="container">
-            <div class="logo">
-                <i class="fas fa-microchip"></i> Mecatrônica
-            </div>
-            <nav>
-                <a href="#o-que-e">O que é</a>
-                <a href="#pilares">Pilares</a>
-                <a href="#onde-esta">Onde está</a>
-                <a href="#estudar">Por que estudar</a>
-                <a href="#futuro">Futuro</a>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Hero -->
-    <section class="hero">
-        <div class="container">
-            <h1><i class="fas fa-robot"></i> Mecatrônica</h1>
-            <p>onde máquinas ganham inteligência.</p>
-            <div class="tagline">
-                <i class="fas fa-cogs"></i> Mecânica · Eletrônica · Computação · Controle
-            </div>
-            <p style="margin-top: 28px; font-size: 1.1rem; max-width: 700px;">
-                A engenharia do futuro que já existe hoje — sistemas integrados que percebem, processam e agem com precisão.
-            </p>
-        </div>
-    </section>
-
     <div class="container">
 
-        <!-- O que é -->
-        <section id="o-que-e">
-            <h2 class="section-title"><i class="fas fa-question-circle"></i> O que é Mecatrônica?</h2>
-            <p class="section-sub">
-                Mecatrônica é uma área da engenharia que surgiu da necessidade de criar sistemas mais inteligentes, eficientes e autônomos. 
-                O termo foi criado no Japão na década de 1960, combinando <strong>mecânica</strong> com <strong>eletrônica</strong>, 
-                mas hoje vai muito além: envolve também software, inteligência artificial e sistemas de controle avançado.
-            </p>
-            <div class="highlight-box">
-                <p>
-                    <i class="fas fa-cube" style="color: #1c5a8b; margin-right: 10px;"></i>
-                    Na prática, é a disciplina por trás de quase tudo que funciona de forma automática ou semiautomática: 
-                    desde um carro com piloto automático até um braço robótico numa linha de montagem, passando pelo drone que faz entregas 
-                    e o eletrodoméstico que aprende seus hábitos.
-                </p>
-            </div>
-        </section>
+        <!-- CABEÇALHO 1 (h1) -->
+        <h1>Mecatrônica</h1>
+        <div class="subhead">A engenharia que integra mecânica, eletrônica, computação e automação</div>
 
-        <!-- Pilares -->
-        <section id="pilares">
-            <h2 class="section-title"><i class="fas fa-layer-group"></i> Os 4 Pilares da Mecatrônica</h2>
-            <p class="section-sub">Cada pilar é essencial para que a máquina ganhe inteligência e autonomia.</p>
-            <div class="cards-grid">
-                <div class="card">
-                    <i class="fas fa-cog"></i>
-                    <h3>Mecânica</h3>
-                    <p>A estrutura física: engrenagens, eixos, pistões, estruturas. É o <strong>corpo</strong> da máquina.</p>
-                    <span class="meta"><i class="fas fa-arrow-right"></i> Corpo</span>
-                </div>
-                <div class="card">
-                    <i class="fas fa-bolt"></i>
-                    <h3>Eletrônica</h3>
-                    <p>Sensores, atuadores e circuitos que percebem o mundo e executam ações. É o <strong>sistema nervoso</strong>.</p>
-                    <span class="meta"><i class="fas fa-arrow-right"></i> Sistema nervoso</span>
-                </div>
-                <div class="card">
-                    <i class="fas fa-microchip"></i>
-                    <h3>Computação</h3>
-                    <p>Algoritmos e programas que processam dados e tomam decisões. É o <strong>cérebro</strong>.</p>
-                    <span class="meta"><i class="fas fa-arrow-right"></i> Cérebro</span>
-                </div>
-                <div class="card">
-                    <i class="fas fa-balance-scale"></i>
-                    <h3>Controle</h3>
-                    <p>A lógica que garante comportamento esperado, mesmo diante de variações. É o <strong>equilíbrio</strong>.</p>
-                    <span class="meta"><i class="fas fa-arrow-right"></i> Equilíbrio</span>
-                </div>
-            </div>
-        </section>
+        <!-- INTRODUÇÃO -->
+        <div class="intro">
+            <p><strong>A Mecatrônica</strong> é uma área do conhecimento que combina, de forma integrada, quatro grandes pilares da engenharia: mecânica, eletrônica, computação e automação. Mais do que uma simples junção de disciplinas, ela representa uma nova forma de pensar e projetar sistemas inteligentes, capazes de perceber o ambiente, processar informações e agir de maneira precisa e eficiente.</p>
+        </div>
 
-        <!-- Onde está presente -->
-        <section id="onde-esta">
-            <h2 class="section-title"><i class="fas fa-globe-americas"></i> Onde a Mecatrônica está presente?</h2>
-            <p class="section-sub">A mecatrônica está em mais lugares do que você imagina:</p>
-            <div class="presence-grid">
-                <div class="presence-item"><i class="fas fa-industry"></i><span>Indústria</span></div>
-                <div class="presence-item"><i class="fas fa-heartbeat"></i><span>Saúde</span></div>
-                <div class="presence-item"><i class="fas fa-car"></i><span>Transporte</span></div>
-                <div class="presence-item"><i class="fas fa-tractor"></i><span>Agronegócio</span></div>
-                <div class="presence-item"><i class="fas fa-home"></i><span>Casa</span></div>
-            </div>
-            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; font-size: 0.95rem;">
-                <span style="background: #e9f0fa; padding: 6px 16px; border-radius: 30px;"><i class="fas fa-robot"></i> Robôs de solda</span>
-                <span style="background: #e9f0fa; padding: 6px 16px; border-radius: 30px;"><i class="fas fa-procedures"></i> Próteses biónicas</span>
-                <span style="background: #e9f0fa; padding: 6px 16px; border-radius: 30px;"><i class="fas fa-car-side"></i> Veículos elétricos</span>
-                <span style="background: #e9f0fa; padding: 6px 16px; border-radius: 30px;"><i class="fas fa-drone"></i> Drones de monitoramento</span>
-                <span style="background: #e9f0fa; padding: 6px 16px; border-radius: 30px;"><i class="fas fa-robot"></i> Aspiradores robôs</span>
-                <span style="background: #e9f0fa; padding: 6px 16px; border-radius: 30px;"><i class="fas fa-microscope"></i> Cirurgia assistida</span>
-                <span style="background: #e9f0fa; padding: 6px 16px; border-radius: 30px;"><i class="fas fa-tachometer-alt"></i> Freios ABS</span>
-            </div>
-        </section>
+        <!-- SEÇÃO 1: COMO SURGIU? (h2) -->
+        <h2>Como surgiu?</h2>
+        <p>O termo <strong>"Mecatrônica"</strong> foi criado no Japão, em 1969, pelo engenheiro <strong>Tetsuro Mori</strong>, da empresa Yaskawa Electric. Ele percebeu que os sistemas modernos já não podiam ser desenvolvidos de forma isolada — era preciso integrar diferentes áreas para criar máquinas cada vez mais sofisticadas. Com o avanço da tecnologia ao longo das décadas seguintes, a Mecatrônica se consolidou como uma das engenharias mais relevantes do século XXI.</p>
 
-        <!-- Por que estudar -->
-        <section id="estudar">
-            <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Por que estudar Mecatrônica?</h2>
-            <p class="section-sub">
-                Porque o mercado de trabalho está sendo transformado pela automação, e quem entende como projetar, programar e manter 
-                sistemas mecatrônicos está na vanguarda dessa transformação.
-            </p>
-            <div class="highlight-box" style="border-left-color: #f39c12;">
-                <p>
-                    <i class="fas fa-users" style="color: #1c5a8b; margin-right: 10px;"></i>
-                    O profissional de mecatrônica é <strong>versátil</strong> por natureza: sabe dialogar com engenheiros mecânicos, 
-                    elétricos e de software — e pode atuar em praticamente qualquer setor da indústria moderna.
-                </p>
-            </div>
-            <p style="margin-top: 16px;">
-                <i class="fas fa-chart-line" style="color: #1c5a8b;"></i> 
-                Além disso, a mecatrônica é uma das áreas com <strong>maior crescimento de demanda</strong> no Brasil e no mundo, 
-                impulsionada pela Indústria 4.0, pela robótica colaborativa e pela Internet das Coisas (IoT).
-            </p>
-        </section>
+        <!-- SEÇÃO 2: PARA QUE SERVE? (h2) -->
+        <h2>Para que serve?</h2>
+        <p>A Mecatrônica está presente em praticamente tudo ao nosso redor. Ela é a base de tecnologias como:</p>
+        <ul>
+            <li>Robôs industriais, usados em fábricas para montar carros e eletrônicos</li>
+            <li>Drones, que combinam motores, sensores e controle computacional</li>
+            <li>Veículos autônomos, que percebem o ambiente e tomam decisões sozinhos</li>
+            <li>Equipamentos médicos, como braços robóticos cirúrgicos</li>
+            <li>Eletrodomésticos inteligentes, como máquinas de lavar com sensores automáticos</li>
+        </ul>
 
-        <!-- Futuro -->
-        <section id="futuro" style="border-bottom: none;">
-            <h2 class="section-title"><i class="fas fa-rocket"></i> O Futuro é Mecatrônico</h2>
-            <p class="section-sub">
-                À medida que máquinas ficam mais inteligentes e mais integradas ao nosso cotidiano, a mecatrônica deixa de ser 
-                uma especialidade técnica e se torna uma <strong>linguagem essencial</strong> para entender o mundo.
-            </p>
-            <div style="background: linear-gradient(145deg, #0b1a2e, #1f3f5c); color: #fff; padding: 32px 28px; border-radius: 24px; margin-top: 12px;">
-                <p style="font-size: 1.2rem; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
-                    <i class="fas fa-microchip" style="font-size: 2.4rem; color: #6fc2f0;"></i>
-                    Projetar sistemas que <strong>pensam, reagem e se adaptam</strong> é o grande desafio — e a grande oportunidade — 
-                    da engenharia contemporânea.
-                </p>
-            </div>
-        </section>
+        <!-- SEÇÃO 3: POR QUE É IMPORTANTE? (h2) -->
+        <h2>Por que é importante?</h2>
+        <p>Vivemos na era da <strong>Indústria 4.0</strong> — um período marcado pela digitalização, automação e conectividade entre máquinas e pessoas. Nesse cenário, a Mecatrônica é uma das áreas mais estratégicas do mercado de trabalho, com alta demanda por profissionais capacitados a desenvolver soluções inovadoras para os desafios do mundo moderno.</p>
+
+        <!-- SEÇÃO 4: O FUTURO DA MECATRÔNICA (h2) com fundo diferenciado -->
+        <div class="future-box">
+            <h2>O futuro da Mecatrônica</h2>
+            <p>Com o avanço da <strong>inteligência artificial</strong>, da <strong>Internet das Coisas (IoT)</strong> e da <strong>manufatura aditiva</strong> (impressão 3D), o campo de atuação da Mecatrônica cresce a cada dia. Profissionais dessa área serão protagonistas no desenvolvimento de cidades inteligentes, sistemas de saúde avançados, exploração espacial e muito mais.</p>
+        </div>
+
+        <!-- Pequeno rodapé informativo (opcional) -->
+        <div style="margin-top: 2.5rem; text-align: center; font-size: 0.9rem; color: #4a5b6e; border-top: 1px solid rgba(27,107,143,0.2); padding-top: 1.5rem;">
+            <span>🚀 Mecatrônica — Engenhando o amanhã.</span>
+        </div>
 
     </div>
-
-    <!-- Rodapé -->
-    <footer>
-        <div class="container">
-            <p>
-                <i class="fas fa-robot"></i> Mecatrônica – onde máquinas ganham inteligência.
-            </p>
-            <p style="font-size: 0.9rem; opacity: 0.8;">
-                Conteúdo inspirado em materiais didáticos · 2026
-            </p>
-            <p style="font-size: 0.85rem; opacity: 0.7;">
-                <i class="fas fa-code"></i> Desenvolvido para GitHub Pages
-            </p>
-        </div>
-    </footer>
-
 </body>
 </html>
