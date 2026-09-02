@@ -1,7 +1,8 @@
-Trabalho de Cultura IA, Sobre Mecatrônica 
+Trabalho de Cultura IA, 
 Integrante: Enzo Di Siqueira 
 Turma: 104
-
+Curso:Mecatrônica 
+Tema: O que é mecatrônica 
     body {
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         background: linear-gradient(145deg, #0e1726 0%, #172437 100%);
